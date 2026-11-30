@@ -63,7 +63,10 @@ status-website:
     //     getAppStatus (público, con CORS abierto).
     //  2. Pasa al español los textos que Upptime escribe en inglés en los
     //     incidentes ("X is down", "Resolved: X is back up…") y saca los emojis.
+    //  3. La plantilla de Upptime trae su propio theme-color (#333) antes del
+    //     nuestro y el teléfono usa el primero: la barra de estado salía de otro gris.
     (function () {
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) { meta.setAttribute("content", "#282829"); });
       var STATUS_URL = "https://southamerica-west1-hanet-edu.cloudfunctions.net/getAppStatus";
       var REFRESH_MS = 60000;
       var appStatus = null;

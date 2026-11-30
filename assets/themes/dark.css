@@ -62,7 +62,8 @@
   color-scheme: dark;
 }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+a, button { touch-action: manipulation; }
 body {
   font-family: var(--hn-body);
   font-size: 16px;
@@ -72,7 +73,7 @@ body {
   overflow-x: hidden;
 }
 a { color: var(--hn-text); }
-a:hover { color: var(--hn-pink-soft); }
+@media (hover: hover) and (pointer: fine) { a:hover { color: var(--hn-pink-soft); } }
 :focus-visible { outline: 2px solid var(--hn-pink-soft); outline-offset: 3px; border-radius: 8px; }
 ::selection { background: var(--hn-pink); color: #fff; }
 
@@ -118,7 +119,8 @@ nav ul a {
   border: 0 !important;
   transition: background-color 120ms ease, color 120ms ease, transform 120ms ease;
 }
-nav ul a:hover { background: var(--hn-surface-2); color: var(--hn-text); }
+@media (hover: hover) and (pointer: fine) { nav ul a:hover { background: var(--hn-surface-2); color: var(--hn-text); } }
+nav ul a:active { background: var(--hn-surface-2); }
 nav ul a:active { transform: scale(0.97); }
 nav ul a[aria-current] { background: var(--hn-active); color: var(--hn-on-active); }
 @media (max-width: 520px) {
