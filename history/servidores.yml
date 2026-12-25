@@ -1,7 +1,7 @@
 url: https://southamerica-west1-hanet-edu.cloudfunctions.net/getAppStatus
-status: degraded
+status: up
 code: 200
-responseTime: 269
-lastUpdated: 2026-12-25T02:51:13.268Z
+responseTime: 268
+lastUpdated: 2026-12-25T18:21:18.853Z
 startTime: 2026-11-26T07:43:42.839Z
 generator: Upptime <https://github.com/upptime/upptime>
