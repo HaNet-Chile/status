@@ -22,21 +22,22 @@
     "url": "https://southamerica-west1-hanet-edu.cloudfunctions.net/getAppStatus",
     "icon": "https://icons.duckduckgo.com/ip3/southamerica-west1-hanet-edu.cloudfunctions.net.ico",
     "slug": "servidores",
-    "status": "degraded",
-    "uptime": "94.15%",
-    "uptimeDay": "100.00%",
+    "status": "up",
+    "uptime": "94.14%",
+    "uptimeDay": "99.66%",
     "uptimeWeek": "73.81%",
-    "uptimeMonth": "93.35%",
-    "uptimeYear": "94.15%",
-    "time": 402,
-    "timeDay": 294,
-    "timeWeek": 317,
-    "timeMonth": 411,
-    "timeYear": 402,
+    "uptimeMonth": "93.33%",
+    "uptimeYear": "94.14%",
+    "time": 401,
+    "timeDay": 309,
+    "timeWeek": 319,
+    "timeMonth": 409,
+    "timeYear": 401,
     "dailyMinutesDown": {
       "2026-12-25": 1101,
       "2026-12-24": 1440,
-      "2026-12-23": 374
+      "2026-12-23": 374,
+      "2026-12-30": 5
     }
   },
   {
