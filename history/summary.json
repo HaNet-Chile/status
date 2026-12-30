@@ -13,7 +13,7 @@
     "time": 227,
     "timeDay": 137,
     "timeWeek": 208,
-    "timeMonth": 230,
+    "timeMonth": 233,
     "timeYear": 227,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,17 @@
     "url": "https://southamerica-west1-hanet-edu.cloudfunctions.net/getAppStatus",
     "icon": "https://icons.duckduckgo.com/ip3/southamerica-west1-hanet-edu.cloudfunctions.net.ico",
     "slug": "servidores",
-    "status": "up",
-    "uptime": "94.03%",
+    "status": "degraded",
+    "uptime": "94.15%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "71.08%",
+    "uptimeWeek": "73.81%",
     "uptimeMonth": "93.35%",
-    "uptimeYear": "94.03%",
-    "time": 405,
-    "timeDay": 300,
-    "timeWeek": 319,
-    "timeMonth": 415,
-    "timeYear": 405,
+    "uptimeYear": "94.15%",
+    "time": 402,
+    "timeDay": 294,
+    "timeWeek": 317,
+    "timeMonth": 411,
+    "timeYear": 402,
     "dailyMinutesDown": {
       "2026-12-25": 1101,
       "2026-12-24": 1440,
@@ -53,7 +53,7 @@
     "time": 241,
     "timeDay": 163,
     "timeWeek": 227,
-    "timeMonth": 251,
+    "timeMonth": 254,
     "timeYear": 241,
     "dailyMinutesDown": {}
   },
@@ -71,7 +71,7 @@
     "time": 145,
     "timeDay": 83,
     "timeWeek": 106,
-    "timeMonth": 135,
+    "timeMonth": 136,
     "timeYear": 145,
     "dailyMinutesDown": {}
   },
@@ -89,7 +89,7 @@
     "time": 145,
     "timeDay": 100,
     "timeWeek": 107,
-    "timeMonth": 150,
+    "timeMonth": 153,
     "timeYear": 145,
     "dailyMinutesDown": {
       "2026-11-26": 41
@@ -109,7 +109,7 @@
     "time": 161,
     "timeDay": 94,
     "timeWeek": 131,
-    "timeMonth": 167,
+    "timeMonth": 165,
     "timeYear": 161,
     "dailyMinutesDown": {}
   }
